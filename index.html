@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>UPI Payment</title>
+<style>
+body{font-family:Arial;background:#f4ecff;}
+.container{width:360px;margin:40px auto;background:#fff;border-radius:12px;padding:20px;box-shadow:0 0 10px rgba(0,0,0,0.1);}
+.header{background:#8b4df6;color:white;text-align:center;padding:20px;border-radius:10px;}
+.tabs{display:flex;justify-content:space-around;margin-top:20px;font-weight:bold;}
+.box{background:#f3eaff;padding:15px;margin-top:15px;border-radius:10px;}
+.warning{background:#ffe3e3;color:#c00;padding:10px;border-radius:6px;margin-top:10px;font-size:14px;}
+.upi-box{border:1px dashed #aaa;padding:12px;margin-top:10px;font-weight:bold;}
+.paybtn{margin-top:20px;width:100%;padding:15px;font-size:18px;background:#8b4df6;color:white;border:none;border-radius:8px;}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="header">
+    <p>Payment Amount</p>
+    <h1>₹3800</h1>
+    <p>00:10:00</p>
+  </div>
+
+  <div class="tabs">
+    <span>Direct Transfer</span>
+    <span>Scan QRCode</span>
+  </div>
+
+  <div class="box">
+    <h3>Select Payment Method</h3>
+    <p>Paytm | PhonePe | GPay</p>
+  </div>
+
+  <div class="warning">
+    ⚠ Payment can only be made once. Multiple payments are not valid!
+  </div>
+
+  <p><b>1. Transfer 3800 Rs to the following UPI</b></p>
+  <div class="upi-box">
+    rajkhairnar1995@oksbi
+  </div>
+
+  <a href="upi://pay?pa=rajkhairnar1995@oksbi&pn=Raj%20Khairnar&am=3800&cu=INR">
+    <button class="paybtn">PAY NOW</button>
+  </a>
+</div>
+
+</body>
+</html>
